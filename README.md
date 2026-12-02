@@ -17,12 +17,17 @@
 
 ## PROCEDURE:
 1.Open the Virtual Lab and select Acceleration Analysis of Grashof Four Bar Mechanism.
+
 2.Enter the given link lengths and input angle in the Variables section.
+
 3.Click Play to run the mechanism simulation.
+
 4.Observe the position, velocity, and acceleration diagrams and check the results.
 
 
 <img width="987" height="380" alt="Screenshot 2026-12-02 105158" src="https://github.com/user-attachments/assets/4fe190b0-a627-4b56-82f2-b553d19d01a9" />
+
+
 <img width="983" height="390" alt="Screenshot 2026-12-02 105319" src="https://github.com/user-attachments/assets/93f6d503-d9e4-48e9-a17f-3de990e79dd1" />
 
 
